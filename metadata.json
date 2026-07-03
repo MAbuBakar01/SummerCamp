@@ -1,0 +1,6 @@
+{
+  "name": "Joyful World",
+  "description": "An interactive children's storybook and playroom featuring a magical fairytale landscape, character activities, and AI-powered storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

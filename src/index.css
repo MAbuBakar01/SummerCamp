@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", sans-serif;
+  --color-brand-sky: #e0f2fe;
+  --color-brand-candy: #fce7f3;
+  --color-brand-mint: #dcfce7;
+  --color-brand-banana: #fef9c3;
+  --color-brand-lavender: #f3e8ff;
+}
+
+@layer utilities {
+  /* Cute text stroke effect for children's titles */
+  .text-stroke {
+    -webkit-text-stroke: 1.5px #1e293b;
+  }
+  .text-stroke-thick {
+    -webkit-text-stroke: 2.5px #1e293b;
+  }
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #1e293b;
+  overflow-x: hidden;
+  user-select: none;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
